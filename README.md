@@ -1,5 +1,9 @@
 # Dvorak Shortcuts for 64-bit Windows
 
+Type in US Dvorak while keeping Ctrl shortcuts like Ctrl+C and Ctrl+V
+in their familiar QWERTY positions. The app automatically pauses remapping
+when you switch to another keyboard layout.
+
 Double-click DvorakShortcuts.exe as a regular user. The EXE runs on its
 own using Windows' .NET Framework. No installation or startup entry is
 needed. This local build is unsigned.
